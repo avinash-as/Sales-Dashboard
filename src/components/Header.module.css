@@ -1,0 +1,23 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  height: 76px;
+  padding: 0 20px;
+  color: #fff;
+  background: #10384c;
+}
+
+.brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.logo { border-radius: 8px; flex: none; }
+.name { font-size: 22px; font-weight: 700; white-space: nowrap; }
+.user { font-size: 14px; padding-right: 8px; }
+
+@media (min-width: 900px) {
+  .header { padding: 0 24px; }
+  .name { font-size: 24px; }
+}

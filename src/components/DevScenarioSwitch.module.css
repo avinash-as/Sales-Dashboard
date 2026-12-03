@@ -1,0 +1,2 @@
+.box { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 12px; color: #536b7c; }
+.box select { padding: 4px 8px; font: inherit; border: 1px solid #dce5ec; border-radius: 8px; background: #fff; }

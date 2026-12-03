@@ -1,0 +1,14 @@
+.pagination { display: flex; align-items: center; gap: 14px; margin-top: 16px; font-size: 14px; color: #536b7c; }
+
+.pagination button {
+  padding: 8px 12px;
+  font: inherit;
+  color: #10384c;
+  background: #fff;
+  border: 1px solid #dce5ec;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.pagination button:disabled { color: #8a9cab; cursor: not-allowed; }
+.pagination button:focus-visible { outline: 3px solid #087f83; outline-offset: 1px; }
